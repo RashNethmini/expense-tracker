@@ -4,6 +4,8 @@ expenses = []
 
 
 def add_expense(amount, category, note=""):
+    if amount <= 0:
+        raise ValueError("Expense amount must be greater than zero.")
     expense = {
         "amount": amount,
         "category": category,
